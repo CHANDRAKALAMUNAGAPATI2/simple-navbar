@@ -1,0 +1,36 @@
+*{
+    padding:0px;
+    border;0px;
+    
+}
+
+h1{
+    display:inline-block;
+    color: rgb(154, 154, 32);
+    margin-left:20px;
+
+}
+
+.navmain{
+    background-color: rgba(0, 0, 0, 0.88);
+}
+
+.nav{
+    display:inline-block;
+    margin-left: 20em;
+
+
+}
+.navbar{
+    color:white;
+    margin:0px 15px;
+    text-decoration: none;
+     margin-right: 2em;
+
+}
+    
+.book{
+    background-color: rgba(182, 182, 53, 0.567);
+    padding: 10px;;
+}
+
